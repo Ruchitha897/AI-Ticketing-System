@@ -1,4 +1,5 @@
-# SmartTicketAI
+
+# AI Ticketing System
 
 An event-driven support ticketing system that reads every incoming ticket with AI, writes
 notes to help whoever picks it up, and routes it to the moderator whose skills actually fit.
@@ -309,4 +310,6 @@ Demo/            screenshots used in this README
 
 ## Author
 
-**Rajveer Sharma**
+**Ruchitha Lagala**
+
+# AI-Ticketing-System
